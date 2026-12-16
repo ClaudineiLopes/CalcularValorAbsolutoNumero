@@ -5,17 +5,17 @@
 void setup() {
   Serial.begin(9600);
   while (!Serial) {
-    ;  // wait for serial port to connect. Needed for native USB port only
+    ;  // Aguardar a conexão com a porta serial.
   }
-  int x = 42;
-  Serial.print("The absolute value of ");
+  int x = 23;
+  Serial.print("O valor absoluto de ");
   Serial.print(x);
-  Serial.print(" is ");
+  Serial.print(" é ");
   Serial.println(abs(x));
-  x = -42;
-  Serial.print("The absolute value of ");
+  x = -33;
+  Serial.print("O valor absoluto de ");
   Serial.print(x);
-  Serial.print(" is ");
+  Serial.print(" é ");
   Serial.println(abs(x));
 }
 
